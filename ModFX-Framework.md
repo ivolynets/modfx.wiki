@@ -1,4 +1,3 @@
-# ModFX
 Simple modular framework for JavaFX applications.
 
 **Table of contents**
